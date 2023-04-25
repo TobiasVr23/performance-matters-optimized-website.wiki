@@ -1,0 +1,2 @@
+# Maandag 23 april
+Vandaag ben ik begonnen met het opzetten van de website terwijl mijn teamgenoten de laatste puntjes op de styleguide aan het zetten waren. Hierbij heb ik bestanden toegevoegd zoals de node-modules, gitignore, prettierignore en package.json. Ook heb ik de html root aangemaakt in de head partial.
