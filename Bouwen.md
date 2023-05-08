@@ -9,3 +9,15 @@ Deze dag ben ik echt aan de slag gegaan met het bouwen, ik heb een forEach gebru
 Zo ziet het er nu uit:
 <br>
 ![Schermopname (74)](https://user-images.githubusercontent.com/112855854/234253180-a47a7b27-9b01-4918-a94b-dffd8c206627.png)
+
+# Maandag 8 mei
+Vandaag heb ik geoefend met JavaScript, ik heb met if else gewerkt om een andere tekst te tonen wanneer je een keuze aanklikt. Hier de code:
+<br>
+![Schermopname (79)](https://user-images.githubusercontent.com/112855854/236786559-a275407c-0a10-40bf-9f62-40f1a1afd4b3.png)
+<br>
+Hier is wat ik heb gemaakt:
+<br>
+![Schermopname (77)](https://user-images.githubusercontent.com/112855854/236787194-4848fe00-9e95-4fb1-a0c2-6d4664d2904e.png)
+![Schermopname (78)](https://user-images.githubusercontent.com/112855854/236787236-71170bc9-39c4-4751-8461-bf7ffe1b8477.png)
+
+
