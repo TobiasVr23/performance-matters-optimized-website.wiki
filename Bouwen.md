@@ -19,5 +19,8 @@ Hier is wat ik heb gemaakt:
 <br>
 ![Schermopname (77)](https://user-images.githubusercontent.com/112855854/236787194-4848fe00-9e95-4fb1-a0c2-6d4664d2904e.png)
 ![Schermopname (78)](https://user-images.githubusercontent.com/112855854/236787236-71170bc9-39c4-4751-8461-bf7ffe1b8477.png)
-
+<br> 
+Ook heb ik aantekeningen gemaakt van de begrippen die bij de oefeningen zaten:
+<br>
+https://github.com/TobiasVr23/performance-matters-optimized-website/wiki/Bouwen#maandag-8-mei
 
