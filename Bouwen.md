@@ -22,5 +22,5 @@ Hier is wat ik heb gemaakt:
 <br> 
 Ook heb ik aantekeningen gemaakt van de begrippen die bij de oefeningen zaten:
 <br>
-https://github.com/TobiasVr23/performance-matters-optimized-website/wiki/Bouwen#maandag-8-mei
+![image](https://github.com/TobiasVr23/performance-matters-optimized-website/assets/112855854/2020df1f-1eef-4db2-bb09-5c406ae4bd5d)
 
