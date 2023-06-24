@@ -1,4 +1,4 @@
-# Woensdag 10 mei 
+## 🗓️ Woensdag 10 mei 
 Vandaag heb ik toegepast wat ik tot nu toe aan JavaScript heb geleerd. Dit heb ik gedaan door een button toe te voegen die een deel tekst laat zien wanneer erop geklikt wordt.
 <br> 
 Hier is de JavaScript code te zien:
