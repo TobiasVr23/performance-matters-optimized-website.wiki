@@ -1,1 +1,1 @@
-Welcome to the performance-matters-optimized-website wiki!
+Hier is te lezen hoe ik aan dit project mee heb gewerkt, deze wiki is bedoeld om persoonlijke progressie te bij te houden en bewijslast te verzamelen. Het officiële proces van de website is [hier](https://github.com/zombie0youssra/performance-matters-optimized-website/wiki) te vinden.
